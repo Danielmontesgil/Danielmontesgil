@@ -1,29 +1,41 @@
-# Welcome to My GitHub
+# Hi, I'm Daniel Montes Gil 👋
 
-Hi! I'm **Daniel Montes Gil**, a software engineer passionate about game development. I work with Unity, Unreal Engine, C#, and C++, among other tools. I invite you to explore my portfolio and learn more about my work on my website:  
-➡️ [Visit my website](https://danielmontesgil.github.io)
+**Software Engineer (C# / .NET)** based in Emmendingen, Germany.
 
----
+I have **7+ years of experience** building C#/.NET applications, modular architectures, internal developer tools (including core SDK distribution tooling used by 23+ studios at Zynga), and CI/CD pipelines. I am focused on **backend engineering with .NET, relational databases, containerization, cloud infrastructure, and practical applied-AI systems**.
 
-## 🔥 Featured Projects
-
-### 1. **[Project 1: Unreal Common UI](https://github.com/Danielmontesgil/UnrealCommonUI)**
-An Unreal Engine and C++ project designed to help me get familiar with UMG and the Common UI system. This is an expandable project where I will continuously add mechanics and new learnings as I progress.
-
-### 2. **[Project 2: C++ Learning Project](https://github.com/Danielmontesgil/Cplusplus-Learning-Projects)**
-Console games purely developed in C++ to practice and enhance my knowledge. So far, I have implemented Hangman and Tic-Tac-Toe, featuring different game modes and an AI.
+➡️ [Portfolio Website](https://danielmontesgil.github.io) • [LinkedIn](https://www.linkedin.com/in/danielmontesgil/) • [dmontesgil@gmail.com](mailto:dmontesgil@gmail.com)
 
 ---
 
-## 📚 Other Projects
+## Featured Project
 
-Check out more of my repositories for various game prototypes. I'm always exploring new ideas and tech to expand my knowledge.
+### [JobPulse-AI](https://github.com/Danielmontesgil/JobPulse-AI) — .NET 9 Backend & Applied-AI Job Radar
+A self-hosted (Raspberry Pi 5 ARM64) and AWS-ready backend service that ingests tech job postings from multiple public APIs, ranks them with a two-stage AI pipeline, and sends Discord Webhook alerts.
+
+- **Stack:** C#, ASP.NET Core 9 Minimal API, Entity Framework Core, PostgreSQL 16, Docker & Docker Compose, GitHub Actions CI, AWS (ECS Fargate, RDS, ECR).
+- **Architecture:** Pluggable multi-source ingestion (`IJobSource`: Arbeitnow, Remotive, Himalayas), SQL-filtered deduplication, PostgreSQL unique/partial/composite indexes, and a configurable `BackgroundService` worker.
+- **Applied AI & Efficiency:** Zero-token regex pre-filter (`Keywords` + `ExcludeKeywords`, filtering ~90% of noise) + Google Gemini structured-JSON classification with `system_instruction` prompt-injection isolation and persistent retry limits.
+- **Security & Testing:** Fail-closed `X-Api-Key` Endpoint Filter (`FixedTimeEquals`), non-root multi-stage `Dockerfile`, strict Discord webhook validation, and **25 offline xUnit tests**.
 
 ---
 
-## 🌐 Get in Touch
+## Core Tech Stack
 
-For more about my work, background, and projects, feel free to reach out or visit my website.  
-📧 Email: [dmontesgil@gmail.com](mailto:dmontesgil@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/danielmontesgil) | [GitHub](https://github.com/Danielmontesgil)
+- **Languages:** C# / .NET, SQL, C++, Python, Go (foundational)
+- **Backend & Data:** ASP.NET Core (.NET 9), Entity Framework Core, PostgreSQL, REST APIs
+- **DevOps & Cloud:** Docker, Docker Compose, Linux (Raspberry Pi 5), AWS (ECS Fargate, RDS, ECR), GitHub Actions, Jenkins, Git
+- **Practices & Tooling:** xUnit, Dependency Injection, SOLID, Security (least privilege, fail-closed auth), Internal Developer Tooling, Unity / C# SDKs
 
+---
+
+## Other Repositories
+
+- **[UnrealCommonUI](https://github.com/Danielmontesgil/UnrealCommonUI)** — C++ and Unreal Engine UI architecture exploration (UMG / Common UI).
+- **[Architecture-Projects](https://github.com/Danielmontesgil/Architecture-Projects)** — Modular C# architecture and design pattern explorations.
+
+---
+
+## Get in Touch
+
+📧 [dmontesgil@gmail.com](mailto:dmontesgil@gmail.com) • 🔗 [LinkedIn](https://www.linkedin.com/in/danielmontesgil/) • 🌐 [Portfolio](https://danielmontesgil.github.io)
